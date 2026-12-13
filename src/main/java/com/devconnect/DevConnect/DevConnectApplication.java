@@ -1,15 +1,14 @@
-package com.devconnect.DevConnectB;
+package com.devconnect.DevConnect;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class DevConnectBApplication {
+public class DevConnectApplication {
 
 	public static void main(String[] args) {
 
-		SpringApplication.run(DevConnectBApplication.class, args);
-
+		SpringApplication.run(DevConnectApplication.class, args);
 	}
 
 }

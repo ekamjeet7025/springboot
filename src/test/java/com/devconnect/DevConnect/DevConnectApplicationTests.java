@@ -1,10 +1,10 @@
-package com.devconnect.DevConnectB;
+package com.devconnect.DevConnect;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class DevConnectBApplicationTests {
+class DevConnectApplicationTests {
 
 	@Test
 	void contextLoads() {
